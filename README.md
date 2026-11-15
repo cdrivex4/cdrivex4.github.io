@@ -12,6 +12,13 @@ This repository hosts the official personal portfolio and systems architecture s
 
 ---
 
+## 🧭 Architecture & Decision Trees
+
+- 🌲 **Living Decision Tree & Pivot Playbook**: [`docs/decisions/DECISION_TREE.md`](docs/decisions/DECISION_TREE.md) *(Ingestion Entrypoint: Active web stack, contrast heuristics, and zero-404 boundaries)*
+- 📜 **Ingestion & Modularity Standard**: Governed by `AGY-FOUNDRY-ARCH-008`
+
+---
+
 ## Featured Project Showcases
 
 1. **[QGalleryX](https://github.com/cdrivex4/QGalleryX)**  
