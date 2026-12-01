@@ -2,3 +2,6 @@
 headshot.jpg
 whatyouneed/
 headshot-placeholder.jpg
+
+# Local knowledge graph cache (contains local machine paths; keep off public Pages)
+graphify-out/

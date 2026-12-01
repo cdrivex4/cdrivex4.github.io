@@ -34,5 +34,6 @@ This repository hosts the official personal portfolio and systems architecture s
 
 ## Recent Changelog
 
+* **2026-12-02:** Responsive single-line hero heading across viewports, balanced 2×2 Focus grid with new Custom Web & Small Projects card, and updated Contact cue for both large builds and local business websites.
 * **2026-11-08:** Published BrizSey Release Candidate 1 (`BrizSeyRC1`) to the official public release repository (`https://github.com/cdrivex4/BrizSey-release`), complete with verified APK downloads, showcase imagery, and centralized GitHub issue tracking.
 * **2026-10-26:** Visual polish, glassmorphism translucency tuning, and responsive grid layout refinements.

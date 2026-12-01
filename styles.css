@@ -195,7 +195,7 @@ nav {
 
 .hero-text h1 {
   font-family: 'Outfit', sans-serif;
-  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  font-size: clamp(2rem, 4.4vw, 3.8rem);
   font-weight: 800;
   line-height: 1.1;
   margin-bottom: 16px;
@@ -433,6 +433,10 @@ hr.section-divider {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 24px;
+}
+
+.cards-grid.focus-grid {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .card {
@@ -789,12 +793,13 @@ footer {
   }
 
   .hero-text h1 {
-    font-size: 2.3rem;
+    font-size: clamp(1.55rem, 6.8vw, 2.5rem);
+    white-space: nowrap;
   }
 
   .hero-tagline {
     font-size: 0.98rem;
-    margin-bottom: 22px;
+    margin: 0 auto 22px;
   }
 
   /* Reactively re-flowing Hero CTA buttons */
@@ -942,5 +947,11 @@ footer {
 
   .nav-links {
     display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards-grid.focus-grid {
+    grid-template-columns: 1fr;
   }
 }
